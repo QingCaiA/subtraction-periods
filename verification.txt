@@ -1,0 +1,124 @@
+Finite subtraction games | clean source build, axiom audit and Lean kernel replay
+Platform win32 x64 | Node.js v26.14.0
+SHA-256 with LF line endings
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+15cc70ba9b5aaf5b862e402fcc7f90327e0ec127dcac68606fa6f44bae571db3  lakefile.toml
+f198ce1b14144e328bf3da2d27ee9c9258d4f8b9326c7ec55fc2988c7449f5a4  lake-manifest.json
+c40a2a27ae97fdb4e6288419cca3f24b7e2471fec96bf260388e3dd55671eed5  Subtraction.lean
+9480c118f41debfafcae0ad066ac4091c69c26910b7aa5d0300c2f93600b9f57  Subtraction/Basic.lean
+f89fc85f14bc96d1aa2c5dd6e837889fd8890d65049bedd7aec2ad8a5308b3cd  Subtraction/Exclusion.lean
+a4996092de01266c68e7e3163c89bcf4621c965d49fa685a0aab48ec205013dd  Subtraction/Finite.lean
+65894c2636a2b5025244df58d106a5cfde569677020ff2b1cc8091af44bc8f5e  Subtraction/Rigidity.lean
+fd9f1b2aeb4880641ee34f8ed936a330782948bae2b84c33a1d3ac88407f53c9  Subtraction/Simultaneous.lean
+7eb1a3f2cc5a96a7ec850992cf77c61696ba26bc1d9464dab9e5be26db5335e2  Subtraction/Sink.lean
+9f33018cdbd84e6c340e3222da59c830dac229e6ed50b9b613af798c33d2fb01  Subtraction/SinkBasic.lean
+ae872a2249daa642e1eb3c9caf4d29dd8dcbbc6d8cae34db18de516cfcd41f7f  Subtraction/SinkRigidity.lean
+7866c35b4d806555a50b934a2a65c96255e76701285008ca0585b0e8f18a8417  Subtraction/Spectrum.lean
+9409c494a81f77e356f84973177ff9f0359ad8c152a0b65a1564e7388fc18edb  Subtraction/Wall.lean
+ed414cb0d3f21dd81b1d864dafd920b290f54f02c030b95b842ded957f82cae9  Audit.lean
+92f82bc563c04eb8af4b6d58c2cd5e088ac3a4b556cdf0caaa078166dc30a0d7  verify.mjs
+$ lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit 0
+$ lake --version
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+exit 0
+$ lake build
+✔ [2/24] Built Subtraction.Basic (1.3s)
+✔ [4/24] Built Subtraction.Wall (4.1s)
+✔ [5/24] Built Subtraction.Rigidity (4.0s)
+✔ [7/24] Built Subtraction.SinkBasic (4.0s)
+✔ [10/24] Built Subtraction.SinkRigidity (1.8s)
+✔ [12/24] Built Subtraction.Finite (1.4s)
+✔ [14/24] Built Subtraction.Exclusion (3.2s)
+✔ [16/24] Built Subtraction.Spectrum (3.1s)
+✔ [18/24] Built Subtraction.Sink (7.5s)
+✔ [20/24] Built Subtraction.Simultaneous (14s)
+✔ [22/24] Built Subtraction (1.3s)
+Build completed successfully (24 jobs).
+exit 0
+$ lake env lean -DwarningAsError=true Audit.lean
+'Subtraction.joint_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.wall_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.unique_sg' depends on axioms: [propext, Quot.sound]
+'Subtraction.at_tail' depends on axioms: [propext, Quot.sound]
+'Subtraction.onset_of_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Exclusion.four_of_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Sink.first_loss' depends on axioms: [propext, Quot.sound]
+'Subtraction.Sink.finite_at_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Sink.fixed_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Sink.fixed_tail_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.minimum_exists' depends on axioms: [propext, Quot.sound]
+'Subtraction.Rigidity.bound_exists' depends on axioms: [propext, Quot.sound]
+'Subtraction.Rigidity.translated_layer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.ferguson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.periodic_multiple' depends on axioms: [propext, Quot.sound]
+'Subtraction.Rigidity.residue_eq' depends on axioms: [propext, Quot.sound]
+'Subtraction.Rigidity.zero_in_window' depends on axioms: [propext, Quot.sound]
+'Subtraction.Rigidity.no_move_multiple' depends on axioms: [propext, Quot.sound]
+'Subtraction.Rigidity.ones_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.hole_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.one_hole_independent' depends on axioms: [propext, Quot.sound]
+'Subtraction.Rigidity.independent_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.one_hole_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.small_one_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.small_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.small_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.small_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.hits_shift' depends on axioms: [propext, Quot.sound]
+'Subtraction.Rigidity.hits_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.representative' depends on axioms: [propext, Quot.sound]
+'Subtraction.Rigidity.dense_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.dense_one_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Rigidity.dense_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Simultaneous.wall_tail' depends on axioms: [propext, Quot.sound]
+'Subtraction.Simultaneous.family_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Simultaneous.fixed_outcomes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Simultaneous.wall_outcome_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Simultaneous.wall_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Simultaneous.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Simultaneous.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Sink.mexCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Sink.family_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Sink.family_outcome' depends on axioms: [propext, Quot.sound]
+'Subtraction.Sink.family_outcome_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Sink.family_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Sink.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Sink.unique_sink_sg' depends on axioms: [propext, Quot.sound]
+'Subtraction.SinkRigidity.maximum_exists' depends on axioms: [propext, Quot.sound]
+'Subtraction.SinkRigidity.initial_nonzero' depends on axioms: [propext]
+'Subtraction.SinkRigidity.zero_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.SinkRigidity.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.SinkRigidity.one_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.SinkRigidity.ones_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.SinkRigidity.hits_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.SinkRigidity.zero_after' depends on axioms: [propext, Quot.sound]
+'Subtraction.SinkRigidity.no_move_multiple' depends on axioms: [propext, Quot.sound]
+'Subtraction.SinkRigidity.dense_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.SinkRigidity.small_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.SinkRigidity.small_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.SinkRigidity.small_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.period_of_values' does not depend on any axioms
+'Subtraction.least_dvd' depends on axioms: [propext, Quot.sound]
+'Subtraction.Wall.losses_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.family_outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.family_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.profile_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.forced_minimum' depends on axioms: [propext, Quot.sound]
+'Subtraction.Wall.fixed_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.fixed_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.min_two_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.Wall.word_tail' depends on axioms: [propext, Quot.sound]
+'Subtraction.Wall.family_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subtraction.drop_zero' depends on axioms: [propext, Quot.sound]
+'Subtraction.win_period' depends on axioms: [propext, Quot.sound]
+'Subtraction.original_heaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+$ lake env leanchecker --fresh -v Subtraction
+replaying Subtraction with --fresh
+exit 0
+PASS | 79 public theorems audited | 11 project modules | fresh kernel replay of import closure | Classical.choice, Quot.sound, propext

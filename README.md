@@ -1,0 +1,54 @@
+# How much of a subtraction game does winning reveal?
+
+[中文摘要](README.zh-CN.md) · [Proof and statement map](PROOF.md) · [Prior work and search limits](PRIORITY.md) · [Kernel transcript](verification.txt)
+
+**For every positive integer $k$, a single set of at most nine moves gives least outcome period $4$ and least Sprague–Grundy period $4k$ under both terminal rules.** Four is the smallest outcome period allowing any separation under either rule. See [`joint_spectrum`](Subtraction.lean#L27) and [`threshold`](Subtraction.lean#L44).
+
+In a one-heap subtraction game, the players alternate removing a number of tokens chosen from a fixed finite set of positive integers. Under the **wall** rule one may remove at most the heap size. Under the **sink** rule one wins by making the heap nonpositive. The outcome records who can win. The Sprague–Grundy (SG) value is the smallest nonnegative integer absent from the options' values. A zero indicates a loss for the player to move. Throughout this note, periods are least positive *eventual* periods unless stated otherwise.
+
+For $k\ge 11$, take the following set, with $p=4k$.
+
+$$
+S_p=\{2,3,9,11,15,17,19,21,p-2\}.
+$$
+
+| Rule | Outcome period | SG period | First periodic heap for outcomes | First periodic heap for SG |
+|---|---:|---:|---:|---:|
+| Wall | 4 | $p$ | 26 | 39 |
+| Sink | 4 | $p$ | $p+25$ | $2p+36$ |
+
+The [joint family theorem](Subtraction/Simultaneous.lean#L205) proves all four onsets are minimal. The [small certificates](Subtraction/Simultaneous.lean#L371) complete the result for $1\le k\le10$ using other move sets. The [positive-heap statement](Subtraction.lean#L102) records a win as true, starting at heap one.
+
+## Fix every single outcome
+
+Under the wall rule, fix the losing heaps to be exactly
+
+$$
+P=\{0,1,4,16\}\cup\{24,28,32,36,\ldots\}.
+$$
+
+As the finite move set varies, [the possible SG periods](Subtraction/Spectrum.lean#L255) are **all positive multiples of four except eight**. Even with this entire win/loss record fixed, the SG period is unbounded. The [large witnesses](Subtraction.lean#L58) keep both first periodic heaps fixed at 21 and 30. A [general exclusion](Subtraction/Exclusion.lean#L89) explains the missing eight.
+
+Under the sink rule, [fixing even an outcome tail start and period](Subtraction/Finite.lean#L96) leaves only finitely many possible least SG periods. A positive losing heap already bounds every move.
+
+## Scope and history
+
+Althöfer and Bültermann asked for extreme separations in [their 1993 preprint](https://www.math.uni-bielefeld.de/sfb343/preprints/pre93003.ps.gz), p. 12, question (ix). Flammenkamp had already established unbounded ratios at outcome period four in wall play. Pan also obtained unbounded ratios by adding one move to a fixed base. [The priority review](PRIORITY.md) compares these constructions with the joint result and the fixed-outcome classification, and identifies several known ingredients.
+
+These are structural results on the extremal question. The paper does not optimize the number of moves, maximize the ratio subject to a largest-move bound, or classify the spectra for every outcome sequence. No worldwide priority or first formalization is asserted.
+
+## Reproduce
+
+Use [elan](https://github.com/leanprover/elan) with the pinned Lean 4.36.0 toolchain. The only Lean library dependency is the bundled standard library. Node.js is optional for the combined verifier.
+
+~~~sh
+git clone https://github.com/QingCaiA/subtraction-periods.git
+cd subtraction-periods
+lake build
+lake env lean -DwarningAsError=true Audit.lean
+lake env leanchecker --fresh -v Subtraction
+~~~
+
+Run `node verify.mjs` for a clean source copy, file hashes, axiom checks and kernel replay. Add `--record` to write the transcript after success. The [verification notes](PROOF.md#verification) describe the trust boundary.
+
+AI-assisted research note prepared with OpenAI Codex, 12 December 2026. The Lean proofs were kernel-checked. The mathematical interpretation and priority assessment have not been peer reviewed.

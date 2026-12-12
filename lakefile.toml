@@ -1,0 +1,9 @@
+name = "subtractionPeriods"
+version = "1.0.0"
+defaultTargets = ["Subtraction"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "Subtraction"
