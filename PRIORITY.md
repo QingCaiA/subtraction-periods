@@ -1,5 +1,7 @@
 # Origin, comparisons and priority review
 
+**Literature update · 24 December 2026.** In a later preprint, [Richard M. Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), proves equality of the least eventual outcome and Grundy periods for ordinary normal play with at most three moves. Four moves can break equality. The threshold 4 here measures the least outcome period allowing separation. The simultaneous construction also treats the sink rule.
+
 Review completed 12 December 2026, including a second search after the Lean proofs. The evidence supports reporting structural results on a historical extremal question. It does not establish worldwide priority for the mathematics, a proof technique, or a formalization.
 
 ## What was actually asked

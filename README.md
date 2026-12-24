@@ -1,5 +1,7 @@
 # How much of a subtraction game does winning reveal?
 
+**Literature update · 24 December 2026.** In a later preprint, [Richard M. Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), proves equality of the least eventual outcome and Grundy periods for ordinary normal play with at most three moves. Four moves can break equality. The threshold 4 here measures the least outcome period allowing separation. The simultaneous construction also treats the sink rule.
+
 [中文摘要](README.zh-CN.md) · [Proof and statement map](PROOF.md) · [Prior work and search limits](PRIORITY.md) · [Kernel transcript](verification.txt)
 
 **For every positive integer $k$, a single set of at most nine moves gives least outcome period $4$ and least Sprague–Grundy period $4k$ under both terminal rules.** Four is the smallest outcome period allowing any separation under either rule. See [`joint_spectrum`](Subtraction.lean#L27) and [`threshold`](Subtraction.lean#L44).
