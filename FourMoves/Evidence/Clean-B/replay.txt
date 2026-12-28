@@ -1,0 +1,796 @@
+Base Std | 451 modules
+base-module Init.Prelude
+base-module Init.Coe
+base-module Init.Notation
+base-module Init.Tactics
+base-module Init.SizeOf
+base-module Init.Core
+base-module Init.BinderNameHint
+base-module Init.Control.Basic
+base-module Init.Control.Id
+base-module Init.Control.Except
+base-module Init.Control.State
+base-module Init.Data.Cast
+base-module Init.SimpLemmas
+base-module Init.Data.Zero
+base-module Init.Data.NeZero
+base-module Init.Data.Nat.Basic
+base-module Init.WF
+base-module Init.MetaTypes
+base-module Init.WFTactics
+base-module Init.Data.Nat.Div.Basic
+base-module Init.Data.Int.Basic
+base-module Init.Data.List.Notation
+base-module Init.Data.List.Basic
+base-module Init.Data.Nat.Bitwise.Basic
+base-module Init.Data.Fin.Basic
+base-module Init.Data.BitVec.BasicAux
+base-module Init.Data.UInt.BasicAux
+base-module Init.Data.Char.Basic
+base-module Init.Data.String.Basic
+base-module Init.Data.Format.Basic
+base-module Init.Data.Repr
+base-module Init.Data.Option.Basic
+base-module Init.Data.ToString.Basic
+base-module Init.Util
+base-module Init.GetElem
+base-module Init.Data.List.ToArrayImpl
+base-module Init.Data.Array.Set
+base-module Init.Data.Array.Basic
+base-module Init.Data.Array.Subarray
+base-module Init.Syntax
+base-module Init.Data.Array.GetLit
+base-module Init.Data.Option.BasicAux
+base-module Init.Meta
+base-module Init.Conv
+base-module Init.While
+base-module Init.NotationExtra
+base-module Init.Data.Bool
+base-module Init.Data.BEq
+base-module Init.PropLemmas
+base-module Init.Data.Int.Lemmas
+base-module Init.Classical
+base-module Init.ByCases
+base-module Init.Data.Nat.MinMax
+base-module Init.Data.Prod
+base-module Init.Data.RArray
+base-module Init.Data.Nat.Linear
+base-module Init.Data.Nat.Log2
+base-module Init.Data.Nat.Power2
+base-module Init.Data.Int.DivMod.Basic
+base-module Init.Data.Int.Order
+base-module Init.Data.Nat.Dvd
+base-module Init.RCases
+base-module Init.Data.Int.DivMod.Bootstrap
+base-module Init.Omega.Int
+base-module Init.Data.Option.Instances
+base-module Init.Data.ToString.Macro
+base-module Init.TacticsExtra
+base-module Init.Ext
+base-module Init.Data.Option.Lemmas
+base-module Init.Data.List.BasicAux
+base-module Init.Control.Lawful.Basic
+base-module Init.Control.EState
+base-module Init.Control.Reader
+base-module Init.System.ST
+base-module Init.Control.StateRef
+base-module Init.Control.Lawful.Instances
+base-module Init.Control.Lawful.Lemmas
+base-module Init.Control.Lawful
+base-module Init.Data.List.Control
+base-module Init.BinderPredicates
+base-module Init.Data.List.Lemmas
+base-module Init.Data.List.TakeDrop
+base-module Init.Data.Function
+base-module Init.Data.List.Zip
+base-module Init.Data.Nat.Gcd
+base-module Init.Omega.IntList
+base-module Init.Omega.Coeffs
+base-module Init.Omega.LinearCombo
+base-module Init.Omega.Constraint
+base-module Init.Omega.Logic
+base-module Init.Omega
+base-module Init.Data.Nat.Lemmas
+base-module Init.Data.Int.Pow
+base-module Init.Data.Nat.Simproc
+base-module Init.Data.Nat.Bitwise.Lemmas
+base-module Init.Data.Int.Bitwise.Basic
+base-module Init.Data.Nat.Div.Lemmas
+base-module Init.Data.Int.DivMod.Lemmas
+base-module Init.Data.Int.Bitwise.Lemmas
+base-module Init.Data.Int.Bitwise
+base-module Init.Data.BitVec.Basic
+base-module Init.Data.UInt.Basic
+base-module Init.Data.ByteArray.Basic
+base-module Init.Data.ByteArray
+base-module Init.Data.Fin.Lemmas
+base-module Init.Data.Nat.Bitwise
+base-module Init.Data.Fin.Bitwise
+base-module Init.Data.Nat.Mod
+base-module Init.Data.Int.LemmasAux
+base-module Init.Data.BitVec.Lemmas
+base-module Init.Data.Fin.Iterate
+base-module Init.Data.BitVec.Folds
+base-module Init.Data.BitVec.Bitblast
+base-module Init.System.Platform
+base-module Init.Data.UInt.Lemmas
+base-module Init.Data.String.Extra
+base-module Init.Data.Char.Lemmas
+base-module Init.Data.List.Sublist
+base-module Init.Data.List.Count
+base-module Init.Data.Subtype
+base-module Init.Data.List.Attach
+base-module Init.Data.List.Pairwise
+base-module Init.Data.List.Range
+base-module Init.Data.List.Find
+base-module Init.Data.List.Nat.TakeDrop
+base-module Init.Data.List.Lex
+base-module Init.Data.String.Lemmas
+base-module Init.Data.String
+base-module Init.Data.Hashable
+base-module Init.Data.List.Erase
+base-module Init.Data.List.Nat.Erase
+base-module Init.Data.List.Nat.Modify
+base-module Init.Data.List.MinMax
+base-module Init.Data.List.Nat.Basic
+base-module Init.Data.List.Monadic
+base-module Init.Data.Fin.Fold
+base-module Init.Data.List.OfFn
+base-module Init.Data.Array.Mem
+base-module Init.Data.List.Nat.BEq
+base-module Init.Data.Array.DecidableEq
+base-module Init.Data.Range.Basic
+base-module Init.Data.Range.Lemmas
+base-module Init.Data.Range
+base-module Init.Data.Array.Lex.Basic
+base-module Init.Data.Array.Bootstrap
+base-module Init.Data.List.Impl
+base-module Init.Data.List.Nat.InsertIdx
+base-module Init.Data.List.ToArray
+base-module Init.Data.Array.Lemmas
+base-module Std.Data.DHashMap.Internal.AssocList.Basic
+base-module Std.Data.DHashMap.RawDef
+base-module Std.Data.Internal.List.Defs
+base-module Init.Data.UInt.Bitwise
+base-module Std.Data.DHashMap.Internal.Index
+base-module Std.Data.DHashMap.Internal.Defs
+base-module Std.Data.DHashMap.Raw
+base-module Std.Data.DHashMap.Basic
+base-module Std.Data.DHashMap.Internal.Raw
+base-module Init.Data.Array.TakeDrop
+base-module Init.Data.List.Perm
+base-module Init.Data.SInt.Basic
+base-module Init.Data.List.Nat.Count
+base-module Init.Data.Array.Count
+base-module Init.Data.Array.Attach
+base-module Init.Data.Array.OfFn
+base-module Init.Data.List.Nat.Range
+base-module Init.Data.Option.List
+base-module Init.Data.Option.Attach
+base-module Init.Data.List.MapIdx
+base-module Init.Data.Array.MapIdx
+base-module Init.Data.Array.InsertIdx
+base-module Init.Data.Array.Zip
+base-module Init.Data.Array.Range
+base-module Init.Data.Stream
+base-module Init.Data.Vector.Basic
+base-module Init.Data.List.Nat.Find
+base-module Init.Data.Array.Find
+base-module Init.Data.Vector.Lemmas
+base-module Init.Data.Array.Lex.Lemmas
+base-module Init.Data.Vector.Lex
+base-module Init.Data.Vector.Attach
+base-module Init.Data.Vector.MapIdx
+base-module Init.Data.Vector.Count
+base-module Init.Data.Vector.DecidableEq
+base-module Init.Data.Vector.Zip
+base-module Init.Data.Vector.OfFn
+base-module Init.Data.Vector.Range
+base-module Init.Data.Array.Erase
+base-module Init.Data.Vector.Erase
+base-module Init.Data.Array.Monadic
+base-module Init.Data.Vector.Monadic
+base-module Init.Data.Vector.InsertIdx
+base-module Init.Data.List.FinRange
+base-module Init.Data.Array.FinRange
+base-module Init.Data.Vector.FinRange
+base-module Init.Data.Array.Extract
+base-module Init.Data.Vector.Extract
+base-module Init.Data.Vector
+base-module Init.Data.Ord
+base-module Init.Data.SInt.Lemmas
+base-module Std.Classes.Ord
+base-module Std.Data.Internal.List.Associative
+base-module Std.Data.DHashMap.Internal.HashesTo
+base-module Std.Data.DHashMap.Internal.AssocList.Lemmas
+base-module Std.Data.DHashMap.Internal.Model
+base-module Std.Data.DHashMap.Internal.WF
+base-module Std.Data.DHashMap.Internal.RawLemmas
+base-module Std.Data.DHashMap.AdditionalOperations
+base-module Std.Data.DHashMap.Lemmas
+base-module Std.Data.DHashMap
+base-module Std.Data.HashMap.Basic
+base-module Std.Data.HashMap.Raw
+base-module Std.Data.HashMap.AdditionalOperations
+base-module Std.Data.HashMap.Lemmas
+base-module Std.Data.HashMap
+base-module Std.Data.HashSet.Basic
+base-module Std.Data.HashSet.Lemmas
+base-module Std.Data.HashSet
+base-module Init.Data.Nat.Compare
+base-module Init.Data.AC
+base-module Std.Data.DTreeMap.Internal.Def
+base-module Std.Data.DTreeMap.Internal.Balanced
+base-module Std.Data.DTreeMap.Internal.Balancing
+base-module Std.Data.Internal.Cut
+base-module Std.Data.DTreeMap.Internal.Ordered
+base-module Std.Data.DTreeMap.Internal.Queries
+base-module Std.Data.DTreeMap.Internal.Operations
+base-module Std.Data.DTreeMap.Internal.WF.Defs
+base-module Std.Data.DTreeMap.Basic
+base-module Std.Data.DTreeMap.Raw.Basic
+base-module Std.Data.DTreeMap.Internal.Cell
+base-module Std.Data.DTreeMap.Internal.Model
+base-module Std.Data.DTreeMap.Internal.WF.Lemmas
+base-module Std.Data.DTreeMap.AdditionalOperations
+base-module Std.Data.DTreeMap
+base-module Std.Data.TreeMap.Basic
+base-module Std.Data.TreeMap.Raw.Basic
+base-module Std.Data.TreeMap.AdditionalOperations
+base-module Std.Data.TreeMap
+base-module Std.Data.TreeSet.Basic
+base-module Std.Data.TreeSet.Raw.Basic
+base-module Std.Data.TreeSet.AdditionalOperations
+base-module Std.Data.DTreeMap.Internal.Lemmas
+base-module Std.Data.DTreeMap.Lemmas
+base-module Std.Data.TreeMap.Lemmas
+base-module Std.Data.TreeSet.Lemmas
+base-module Std.Data.TreeSet
+base-module Std.Data.DHashMap.RawLemmas
+base-module Std.Data.HashMap.RawLemmas
+base-module Std.Data.HashSet.Raw
+base-module Std.Data.HashSet.RawLemmas
+base-module Std.Data
+base-module Std.Sat.AIG.Basic
+base-module Std.Sat.AIG.LawfulOperator
+base-module Std.Sat.AIG.Lemmas
+base-module Std.Sat.AIG.Cached
+base-module Std.Sat.AIG.CachedLemmas
+base-module Std.Sat.AIG.CachedGates
+base-module Std.Sat.AIG.CachedGatesLemmas
+base-module Init.Data.ToString
+base-module Std.Sat.CNF.Literal
+base-module Std.Sat.CNF.Basic
+base-module Std.Sat.CNF.Relabel
+base-module Std.Sat.CNF.RelabelFin
+base-module Std.Sat.CNF.Dimacs
+base-module Std.Sat.CNF
+base-module Std.Sat.AIG.CNF
+base-module Std.Sat.AIG.Relabel
+base-module Std.Sat.AIG.RelabelNat
+base-module Std.Sat.AIG.RefVec
+base-module Std.Sat.AIG.LawfulVecOperator
+base-module Std.Sat.AIG.RefVecOperator.Map
+base-module Std.Sat.AIG.RefVecOperator.Zip
+base-module Std.Sat.AIG.RefVecOperator.Fold
+base-module Std.Sat.AIG.RefVecOperator
+base-module Std.Sat.AIG.If
+base-module Std.Sat.AIG
+base-module Std.Sat
+base-module Init.System.IOError
+base-module Init.System.FilePath
+base-module Init.System.IO
+base-module Std.Sync.Basic
+base-module Init.System.Promise
+base-module Init.Data.Queue
+base-module Std.Sync.Mutex
+base-module Std.Sync.Channel
+base-module Std.Sync.RecursiveMutex
+base-module Std.Sync.Barrier
+base-module Std.Sync
+base-module Std.Time.Internal.Bounded
+base-module Init.Data.Nat.Lcm
+base-module Init.Data.Int.Gcd
+base-module Init.Data.Int.Cooper
+base-module Init.Data.Int.Linear
+base-module Std.Internal.Rat
+base-module Std.Time.Internal.UnitVal
+base-module Std.Time.Internal
+base-module Std.Time.Time.Unit.Nanosecond
+base-module Std.Time.Time.Unit.Second
+base-module Std.Time.Time.Unit.Minute
+base-module Std.Time.Time.Unit.Hour
+base-module Std.Time.Time.Unit.Millisecond
+base-module Std.Time.Time.Unit.Basic
+base-module Std.Time.Time.Basic
+base-module Std.Time.Time.HourMarker
+base-module Std.Time.Time.PlainTime
+base-module Std.Time.Time
+base-module Std.Time.Date.Unit.Day
+base-module Std.Time.Date.Unit.Month
+base-module Std.Time.Date.Unit.Year
+base-module Std.Time.Date.Unit.Weekday
+base-module Std.Time.Date.Unit.Week
+base-module Std.Time.Date.Unit.Basic
+base-module Std.Time.Date.ValidDate
+base-module Std.Time.Date.Basic
+base-module Std.Time.Date.PlainDate
+base-module Std.Time.Date
+base-module Std.Time.Duration
+base-module Std.Time.DateTime.Timestamp
+base-module Std.Time.DateTime.PlainDateTime
+base-module Std.Time.DateTime
+base-module Std.Time.Zoned.Offset
+base-module Std.Time.Zoned.TimeZone
+base-module Std.Time.Zoned.DateTime
+base-module Std.Time.Zoned.ZoneRules
+base-module Std.Time.Zoned.ZonedDateTime
+base-module Std.Internal.Parsec.Basic
+base-module Std.Internal.Parsec.String
+base-module Std.Internal.Parsec.ByteArray
+base-module Std.Internal.Parsec
+base-module Std.Time.Zoned.Database.TzIf
+base-module Std.Time.Zoned.Database.Basic
+base-module Std.Time.Zoned.Database.TZdb
+base-module Std.Time.Zoned.Database.Windows
+base-module Std.Time.Zoned.Database
+base-module Std.Time.Zoned
+base-module Std.Time.Format.Basic
+base-module Std.Time.Notation.Spec
+base-module Std.Time.Format
+base-module Std.Time.Notation
+base-module Std.Time
+base-module Std.Tactic.BVDecide.Bitblast.BoolExpr.Basic
+base-module Std.Tactic.BVDecide.Bitblast.BoolExpr
+base-module Init.Data.BitVec
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Basic
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Eq
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Add
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Carry
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Not
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Ult
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.GetLsbD
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Var
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Const
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.ShiftLeft
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.ShiftRight
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Append
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Replicate
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Extract
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.RotateLeft
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.RotateRight
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Mul
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Neg
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Sub
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.ZeroExtend
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Udiv
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Umod
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Expr
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Pred
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Substructure
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Basic
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Eq
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Add
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Carry
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Not
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Ult
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.GetLsbD
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Const
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Var
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.ShiftLeft
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.ShiftRight
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Append
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Replicate
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Extract
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.RotateLeft
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.RotateRight
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Mul
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Neg
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Sub
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.ZeroExtend
+base-module Std.Tactic.BVDecide.Normalize.Bool
+base-module Std.Tactic.BVDecide.Normalize.Canonicalize
+base-module Std.Tactic.BVDecide.Normalize.BitVec
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Udiv
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Operations.Umod
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Expr
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas.Pred
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Lemmas
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit
+base-module Std.Tactic.BVDecide.Bitblast.BVExpr
+base-module Std.Tactic.BVDecide.Bitblast
+base-module Std.Tactic.BVDecide.LRAT.Actions
+base-module Std.Tactic.BVDecide.LRAT.Internal.Entails
+base-module Std.Tactic.BVDecide.LRAT.Internal.PosFin
+base-module Std.Tactic.BVDecide.LRAT.Internal.Assignment
+base-module Std.Tactic.BVDecide.LRAT.Internal.Clause
+base-module Std.Tactic.BVDecide.LRAT.Internal.Formula.Class
+base-module Std.Tactic.BVDecide.LRAT.Internal.Formula.Implementation
+base-module Std.Tactic.BVDecide.LRAT.Internal.CNF
+base-module Std.Tactic.BVDecide.LRAT.Internal.Formula.Lemmas
+base-module Std.Tactic.BVDecide.LRAT.Internal.Formula.RupAddResult
+base-module Std.Tactic.BVDecide.LRAT.Internal.Formula.RupAddSound
+base-module Std.Tactic.BVDecide.LRAT.Internal.Formula.RatAddResult
+base-module Std.Tactic.BVDecide.LRAT.Internal.Formula.RatAddSound
+base-module Std.Tactic.BVDecide.LRAT.Internal.Formula.Instance
+base-module Std.Tactic.BVDecide.LRAT.Internal.Formula
+base-module Std.Tactic.BVDecide.LRAT.Internal.Convert
+base-module Std.Tactic.BVDecide.LRAT.Internal.LRATChecker
+base-module Std.Tactic.BVDecide.LRAT.Internal.Actions
+base-module Std.Tactic.BVDecide.LRAT.Internal.LRATCheckerSound
+base-module Std.Tactic.BVDecide.LRAT.Checker
+base-module Std.Tactic.BVDecide.LRAT.Parser
+base-module Std.Tactic.BVDecide.LRAT
+base-module Std.Tactic.BVDecide.Normalize.Equal
+base-module Std.Tactic.BVDecide.Normalize.Prop
+base-module Std.Tactic.BVDecide.Normalize
+base-module Std.Tactic.BVDecide.Reflect
+base-module Init.Simproc
+base-module Std.Tactic.BVDecide.Syntax
+base-module Std.Tactic.BVDecide
+base-module Std.Tactic
+base-module Std.Internal.Async.Basic
+base-module Std.Internal.UV.Loop
+base-module Std.Internal.UV.Timer
+base-module Init.Data.Float
+base-module Init.Data.SInt.Float
+base-module Init.Data.Float32
+base-module Init.Data.SInt.Float32
+base-module Init.Data.SInt.Bitwise
+base-module Init.Data.SInt
+base-module Std.Net.Addr
+base-module Std.Net
+base-module Std.Internal.UV.TCP
+base-module Std.Internal.UV.UDP
+base-module Std.Internal.UV
+base-module Std.Internal.Async.Timer
+base-module Std.Internal.Async.TCP
+base-module Std.Internal.Async.UDP
+base-module Std.Internal.Async
+base-module Std.Internal
+base-module Std
+compiler-skip Game FourMoves.P._cstage2
+compiler-skip Game FourMoves.P._cstage1
+replayed Game 31 of 33
+dependencies Game #[propext, Quot.sound, Classical.choice]
+compiler-skip Cells FourMoves.cell._cstage2
+compiler-skip Cells FourMoves.head._cstage1
+compiler-skip Cells FourMoves.back._cstage2
+compiler-skip Cells FourMoves.word._cstage2
+compiler-skip Cells FourMoves.U._cstage2
+compiler-skip Cells FourMoves.V._cstage1
+compiler-skip Cells FourMoves.cell._cstage1
+compiler-skip Cells FourMoves.word._cstage1
+compiler-skip Cells FourMoves.head._cstage2
+compiler-skip Cells FourMoves.back._cstage1
+compiler-skip Cells FourMoves.V._cstage2
+compiler-skip Cells FourMoves.U._cstage1
+replayed Cells 49 of 61
+dependencies Cells #[propext, Quot.sound, Classical.choice]
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_25._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_58._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_26._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_43._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_80._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_78._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_15._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_14._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_82._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_29._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_50._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_19._cstage2
+compiler-skip Opening FourMoves.tacticMex_arith._closed_5._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_70._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._cstage1
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_7._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_75._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_2._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_30._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_32._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_21._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_22._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_6._cstage2
+compiler-skip Opening FourMoves.tacticOpening_band._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_17._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_52._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_20._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_39._cstage2
+compiler-skip Opening FourMoves.tacticMex_arith._closed_1._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_37._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_73._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_48._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_18._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_11._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_12._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_33._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_28._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_54._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_47._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_8._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_40._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_71._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_87._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_49._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_61._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_79._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_68._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_60._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_9._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_36._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_3._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_16._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_23._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_64._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_35._cstage2
+compiler-skip Opening FourMoves.tacticOpening_band._closed_1._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_5._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_38._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_42._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_10._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_77._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_63._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_34._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_27._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_1._cstage2
+compiler-skip Opening FourMoves.tacticMex_arith._cstage1
+compiler-skip Opening FourMoves.tacticMex_arith._closed_6._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_45._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_24._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_65._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_51._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_46._cstage2
+compiler-skip Opening FourMoves.tacticOpening_band._closed_5._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_81._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_67._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_53._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_4._cstage2
+compiler-skip Opening FourMoves.tacticOpening_band._cstage1
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_31._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_72._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_86._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_66._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_41._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_56._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_13._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_44._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_55._cstage2
+compiler-skip Opening FourMoves.tacticMex_arith._closed_4._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_47._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_8._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_33._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_28._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_12._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_11._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._cstage1
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_54._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_37._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_18._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_48._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_69._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_20._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_52._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_39._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_17._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_2._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_6._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_74._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_32._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_21._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_22._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_30._cstage2
+compiler-skip Opening FourMoves.tacticOpening_band._closed_2._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_19._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_84._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_7._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_15._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_29._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_14._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_85._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_50._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_43._cstage2
+compiler-skip Opening FourMoves.tacticMex_arith._closed_3._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_26._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_57._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_25._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_83._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_55._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_41._cstage2
+compiler-skip Opening FourMoves.tacticMex_arith._cstage2
+compiler-skip Opening FourMoves.tacticOpening_band._closed_3._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_31._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_13._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_59._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_44._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_62._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_4._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_53._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_45._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_24._cstage2
+compiler-skip Opening FourMoves.tacticMex_arith._closed_2._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_51._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_46._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_27._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_1._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_34._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_88._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_38._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_42._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_10._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_89._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_5._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_35._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_16._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_23._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_3._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_9._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_36._cstage2
+compiler-skip Opening FourMoves.tacticOpening_band._closed_4._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_40._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticOpening_band_1._closed_76._cstage2
+compiler-skip Opening FourMoves._aux_Opening___macroRules_FourMoves_tacticMex_arith_1._closed_49._cstage2
+replayed Opening 540 of 703
+dependencies Opening #[propext, Quot.sound]
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_69._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_48._cstage2
+compiler-skip Gaps FourMoves.tacticPosition._cstage1
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_37._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_4._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_23._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_16._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_11._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_27._cstage2
+compiler-skip Gaps FourMoves.tacticSmall_value._closed_1._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_8._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_83._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_26._cstage2
+compiler-skip Gaps FourMoves.tacticPosition._closed_6._cstage2
+compiler-skip Gaps FourMoves.tacticSmall_value._closed_5._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_25._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_57._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_50._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_24._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_14._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_85._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._cstage1
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_15._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_3._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_84._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_19._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_13._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_21._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_22._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_74._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_2._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_38._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_42._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_26._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_25._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._cstage1
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_12._cstage2
+compiler-skip Gaps FourMoves.tacticPosition._closed_4._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_64._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_68._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_60._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_3._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_19._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_79._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_71._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_20._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_49._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_87._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_17._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_61._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_56._cstage2
+compiler-skip Gaps FourMoves.tacticSmall_value._closed_2._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_72._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_86._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_66._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_41._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_6._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_67._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_81._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_4._cstage2
+compiler-skip Gaps FourMoves.tacticPosition._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_65._cstage2
+compiler-skip Gaps FourMoves.tacticPosition._closed_3._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_90._cstage2
+compiler-skip Gaps FourMoves.tacticSmall_value._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_51._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_46._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_27._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_77._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_8._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_63._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_75._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_30._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_32._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_6._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_70._cstage2
+compiler-skip Gaps FourMoves.tacticSmall_value._closed_3._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_9._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_7._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_29._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_82._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_80._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_78._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_5._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_58._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_10._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_43._cstage2
+compiler-skip Gaps FourMoves.tacticPosition._closed_2._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_1._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_47._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_54._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_33._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_28._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_12._cstage2
+compiler-skip Gaps FourMoves.tacticSmall_value._closed_4._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_18._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_73._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_17._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_20._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_52._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_39._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_88._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_1._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_34._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_14._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_24._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_45._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_15._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_53._cstage2
+compiler-skip Gaps FourMoves.tacticSmall_value._cstage1
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_18._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_31._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_2._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_55._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_44._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_59._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_62._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_13._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_21._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_22._cstage2
+compiler-skip Gaps FourMoves.tacticPosition._closed_5._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_40._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_76._cstage2
+compiler-skip Gaps FourMoves.tacticPosition._closed_1._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_9._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_36._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_7._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticSmall_value_1._closed_11._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_16._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_35._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_23._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_5._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_10._cstage2
+compiler-skip Gaps FourMoves._aux_Gaps___macroRules_FourMoves_tacticPosition_1._closed_89._cstage2
+replayed Gaps 251 of 387
+dependencies Gaps #[propext, Quot.sound]
+replayed Edges 255 of 255
+dependencies Edges #[propext, Quot.sound, Classical.choice]
+replayed Rows 159 of 159
+dependencies Rows #[propext, Quot.sound, Classical.choice]
+replayed Pattern 63 of 63
+dependencies Pattern #[Classical.choice, propext, Quot.sound]
+replayed Rigidity 21 of 21
+dependencies Rigidity #[propext, Quot.sound, Classical.choice]
+replayed Onsets 22 of 22
+dependencies Onsets #[propext, Quot.sound, Classical.choice]
+compiler-skip Boundary FourMoves.decTest5._cstage1
+compiler-skip Boundary FourMoves.sample._cstage1
+compiler-skip Boundary FourMoves.option5._cstage1
+compiler-skip Boundary FourMoves.decTest5._cstage2
+compiler-skip Boundary FourMoves.sample._closed_1._cstage2
+compiler-skip Boundary FourMoves.sample._cstage2
+compiler-skip Boundary FourMoves.decTest5._lambda_1._cstage2
+compiler-skip Boundary FourMoves.option5._cstage2
+replayed Boundary 58 of 66
+dependencies Boundary #[propext, Quot.sound, Classical.choice]
+replayed Main 23 of 23
+dependencies Main #[propext, Quot.sound, Classical.choice]
+PASS replayed=1472 theorems=1435 skipped=321

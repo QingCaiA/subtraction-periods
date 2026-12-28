@@ -1,0 +1,209 @@
+theorem FourMoves.joint : (∀ (m k : Nat),
+    2 ≤ m →
+      2 * m ≤ k →
+        FourMoves.Solved (FourMoves.moves m k) (FourMoves.word m k) (3 * k) (FourMoves.P m k) (FourMoves.P m k + 1)
+            (m * FourMoves.P m k) ∧
+          (∀ (t r : Nat), r < FourMoves.P m k → FourMoves.word m k (t * FourMoves.P m k + r) = FourMoves.cell m k t r) ∧
+            FourMoves.P m k < m * FourMoves.P m k ∧ m * FourMoves.P m k / FourMoves.P m k = m) ∧
+  (∀ (m : Nat),
+      2 ≤ m →
+        ∃ g,
+          FourMoves.Solved (fun s => s = 2 * m ∨ s = 3 * m ∨ s = 6 * m - 1 ∨ s = 7 * m) g (6 * m) (9 * m - 1) (9 * m)
+              (m * (9 * m - 1)) ∧
+            9 * m - 1 < m * (9 * m - 1) ∧ m * (9 * m - 1) / (9 * m - 1) = m) ∧
+    (∀ (m : Nat),
+        2 ≤ m →
+          ∀ (L : Nat),
+            ∃ k,
+              L < k ∧
+                FourMoves.moves m k k ∧
+                  (∀ (s : Nat), FourMoves.moves m k s → k ≤ s) ∧
+                    FourMoves.Solved (FourMoves.moves m k) (FourMoves.word m k) (3 * k) (FourMoves.P m k)
+                      (FourMoves.P m k + 1) (m * FourMoves.P m k)) ∧
+      (∀ (k : Nat),
+          5 ≤ k →
+            ∃ g,
+              FourMoves.Solved (FourMoves.moves 3 k) g (3 * k) (4 * k + 2) (if k = 5 then 35 else 4 * k + 3)
+                (12 * k + 6)) ∧
+        FourMoves.IsSG (FourMoves.moves 3 5) FourMoves.sample ∧
+          FourMoves.sample 34 = 2 ∧ FourMoves.sample 100 = 4 ∧ ¬FourMoves.Period FourMoves.sample 23 66 :=
+⟨fun x x_1 hm hk => ⟨FourMoves.family hm hk, ⟨fun t x_2 hr => FourMoves.at_cell hr t, FourMoves.ratio hm hk⟩⟩,
+  ⟨FourMoves.everyMultiplier,
+    ⟨FourMoves.unbounded,
+      ⟨FourMoves.three,
+        ⟨FourMoves.sampleSG,
+          ⟨FourMoves.joint._proof_1,
+            ⟨FourMoves.joint._proof_2, FourMoves.boundary.right.right.right.right.right.left⟩⟩⟩⟩⟩⟩⟩
+def FourMoves.Solved : FourMoves.Rule → (Nat → Nat) → Nat → Nat → Nat → Nat → Prop :=
+fun S g a p b q =>
+  FourMoves.ExactlyFour S ∧
+    FourMoves.Positive S ∧
+      FourMoves.IsSG S g ∧
+        FourMoves.IsOutcome S (FourMoves.Loss g) ∧
+          (∀ (f : Nat → Nat), FourMoves.IsSG S f → f = g) ∧
+            (∀ (o : Nat → Prop), FourMoves.IsOutcome S o → o = FourMoves.Loss g) ∧
+              FourMoves.Spectrum (FourMoves.Loss g) a p ∧
+                FourMoves.Spectrum g b q ∧ FourMoves.Exact (FourMoves.Loss g) a p ∧ FourMoves.Exact g b q
+def FourMoves.Period.{u} : {α : Sort u} → (Nat → α) → Nat → Nat → Prop :=
+fun {α} f N q => 0 < q ∧ ∀ (n : Nat), N ≤ n → f (n + q) = f n
+def FourMoves.Exact.{u} : {α : Sort u} → (Nat → α) → Nat → Nat → Prop :=
+fun {α} f a p => FourMoves.Period f a p ∧ ∀ (N q : Nat), FourMoves.Period f N q → a ≤ N ∧ p ≤ q
+def FourMoves.Spectrum.{u} : {α : Sort u} → (Nat → α) → Nat → Nat → Prop :=
+fun {α} f a p => ∀ (N q : Nat), FourMoves.Period f N q ↔ a ≤ N ∧ 0 < q ∧ p ∣ q
+def FourMoves.IsSG : FourMoves.Rule → (Nat → Nat) → Prop :=
+fun S g => ∀ (n : Nat), FourMoves.Mex (FourMoves.Reach S g n) (g n)
+def FourMoves.Reach : FourMoves.Rule → (Nat → Nat) → Nat → Nat → Prop :=
+fun S g n y => ∃ s, S s ∧ s ≤ n ∧ g (n - s) = y
+def FourMoves.Mex : (Nat → Prop) → Nat → Prop :=
+fun R x => ¬R x ∧ ∀ (y : Nat), y < x → R y
+def FourMoves.moves : Nat → Nat → Nat → Prop :=
+fun m k s => s = k ∨ s = k + m ∨ s = 3 * k - 1 ∨ s = 3 * k + m
+def FourMoves.IsOutcome : FourMoves.Rule → (Nat → Prop) → Prop :=
+fun S o => ∀ (n : Nat), o n ↔ ¬∃ s, S s ∧ s ≤ n ∧ o (n - s)
+def FourMoves.Loss : (Nat → Nat) → Nat → Prop :=
+fun g n => g n = 0
+def FourMoves.cell : Nat → Nat → Nat → Nat → Nat :=
+fun m k t r =>
+  if r = 0 then FourMoves.head m t
+  else
+    if r < k then 0
+    else
+      if r = k then if t = 0 then 1 else FourMoves.V m t 0
+      else
+        if r < 2 * k then 1
+        else
+          if r < 2 * k + m then FourMoves.U m t (r - 2 * k)
+          else
+            if r < 3 * k - 1 then 0
+            else
+              if r < 3 * k then if t = 0 then 2 else 0
+              else
+                if r < 3 * k + m then FourMoves.V m t (r - 3 * k)
+                else
+                  if r < 4 * k - 1 then 1 else if r < 4 * k then if t = 0 then 3 else 1 else FourMoves.U m t (r - 4 * k)
+def FourMoves.word : Nat → Nat → Nat → Nat :=
+fun m k n => FourMoves.cell m k (n / FourMoves.P m k) (n % FourMoves.P m k)
+def FourMoves.sample : Nat → Nat :=
+fun n =>
+  let i := if n < 35 then n else 35 + (n - 35) % 66;
+  42311112000032211233003221111300002341132300232111130000223113320022311112000042431333202221111100000 / 10 ^ i % 10
+theorem FourMoves.boundary : FourMoves.IsSG (FourMoves.moves 3 5) FourMoves.sample ∧
+  FourMoves.IsOutcome (FourMoves.moves 3 5) (FourMoves.Loss FourMoves.sample) ∧
+    (∀ (f : Nat → Nat), FourMoves.IsSG (FourMoves.moves 3 5) f → f = FourMoves.sample) ∧
+      FourMoves.sample 34 = 2 ∧
+        FourMoves.sample 100 = 4 ∧
+          ¬FourMoves.Period FourMoves.sample 23 66 ∧
+            FourMoves.Spectrum (FourMoves.Loss FourMoves.sample) 15 22 ∧
+              FourMoves.Spectrum FourMoves.sample 35 66 ∧
+                FourMoves.Exact (FourMoves.Loss FourMoves.sample) 15 22 ∧ FourMoves.Exact FourMoves.sample 35 66 :=
+let_fun pos5 := fun s hs => Decidable.byContradiction fun a => FourMoves.boundary._proof_1 s hs a;
+⟨FourMoves.sampleSG,
+  ⟨FourMoves.IsSG.outcome FourMoves.sampleSG,
+    ⟨fun x hf => FourMoves.IsSG.unique pos5 hf FourMoves.sampleSG,
+      ⟨FourMoves.boundary._proof_2,
+        ⟨FourMoves.boundary._proof_3,
+          ⟨fun h =>
+            let_fun this := ((FourMoves.sampleGrundy 23 66).mp h).left;
+            FourMoves.boundary._proof_4 this,
+            ⟨FourMoves.sampleLoss,
+              ⟨FourMoves.sampleGrundy,
+                ⟨FourMoves.Spectrum.exact FourMoves.sampleLoss (of_decide_eq_true (id (Eq.refl true))),
+                  FourMoves.Spectrum.exact FourMoves.sampleGrundy (of_decide_eq_true (id (Eq.refl true)))⟩⟩⟩⟩⟩⟩⟩⟩⟩
+'FourMoves.Rule' does not depend on any axioms
+'FourMoves.Positive' does not depend on any axioms
+'FourMoves.ExactlyFour' does not depend on any axioms
+'FourMoves.moves' does not depend on any axioms
+'FourMoves.P' does not depend on any axioms
+'FourMoves.Reach' does not depend on any axioms
+'FourMoves.Mex' does not depend on any axioms
+'FourMoves.IsSG' does not depend on any axioms
+'FourMoves.Loss' does not depend on any axioms
+'FourMoves.IsOutcome' does not depend on any axioms
+'FourMoves.Period' does not depend on any axioms
+'FourMoves.Exact' does not depend on any axioms
+'FourMoves.Spectrum' does not depend on any axioms
+'FourMoves.Spectrum.exact' depends on axioms: [propext]
+'FourMoves.Period.multiple' depends on axioms: [propext, Quot.sound]
+'FourMoves.Period.loss' does not depend on any axioms
+'FourMoves.IsSG.outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.IsSG.unique' depends on axioms: [propext, Quot.sound]
+'FourMoves.IsOutcome.unique' depends on axioms: [propext, Quot.sound]
+'FourMoves.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.pos' depends on axioms: [propext, Quot.sound]
+'FourMoves.ppos' depends on axioms: [propext, Quot.sound]
+'FourMoves.U' does not depend on any axioms
+'FourMoves.V' does not depend on any axioms
+'FourMoves.head' does not depend on any axioms
+'FourMoves.cell' does not depend on any axioms
+'FourMoves.word' does not depend on any axioms
+'FourMoves.back' does not depend on any axioms
+'FourMoves.Check' does not depend on any axioms
+'FourMoves.Local' does not depend on any axioms
+'FourMoves.u_range' depends on axioms: [propext, Quot.sound]
+'FourMoves.u_first' depends on axioms: [propext]
+'FourMoves.u_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.u_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.u_repeat' depends on axioms: [propext, Quot.sound]
+'FourMoves.at_cell' depends on axioms: [propext, Quot.sound]
+'FourMoves.decompose' depends on axioms: [propext]
+'FourMoves.back_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.liftCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.edgeA' depends on axioms: [propext, Quot.sound]
+'FourMoves.firstBlock' depends on axioms: [propext, Quot.sound]
+'FourMoves.check_zero' depends on axioms: [propext, Quot.sound]
+'FourMoves.check_one' depends on axioms: [propext, Quot.sound]
+'FourMoves.band1' depends on axioms: [propext, Quot.sound]
+'FourMoves.band3' depends on axioms: [propext, Quot.sound]
+'FourMoves.band5' depends on axioms: [propext, Quot.sound]
+'FourMoves.band7' depends on axioms: [propext, Quot.sound]
+'FourMoves.band0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.band2' depends on axioms: [propext, Quot.sound]
+'FourMoves.band4start' depends on axioms: [propext, Quot.sound]
+'FourMoves.edgeB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.band4rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.band6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.band8' depends on axioms: [propext, Quot.sound]
+'FourMoves.laterBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.allCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.word_sg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.Zone' does not depend on any axioms
+'FourMoves.loss_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.lossLate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.noFourCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.uniqueFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.cellRepeat' depends on axioms: [propext, Quot.sound]
+'FourMoves.repeatWord' depends on axioms: [propext, Quot.sound]
+'FourMoves.repeatLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.anchor' depends on axioms: [propext, Quot.sound]
+'FourMoves.loss_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.sg_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.mismatchLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.loss_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.sg_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.loss_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.sg_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.transport' depends on axioms: [propext, Quot.sound]
+'FourMoves.reduce_shift' depends on axioms: [propext, Quot.sound]
+'FourMoves.sample' does not depend on any axioms
+'FourMoves.option5' does not depend on any axioms
+'FourMoves.test5' does not depend on any axioms
+'FourMoves.decTest5' does not depend on any axioms
+'FourMoves.finite5' does not depend on any axioms
+'FourMoves.cycle5' depends on axioms: [propext, Quot.sound]
+'FourMoves.checks5' depends on axioms: [propext, Quot.sound]
+'FourMoves.sampleSG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.outcome5' depends on axioms: [propext, Quot.sound]
+'FourMoves.sampleLoss' depends on axioms: [propext, Quot.sound]
+'FourMoves.sampleGrundy' depends on axioms: [propext, Quot.sound]
+'FourMoves.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.Solved' does not depend on any axioms
+'FourMoves.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.ratio' depends on axioms: [propext, Quot.sound]
+'FourMoves.everyMultiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FourMoves.joint' depends on axioms: [propext, Classical.choice, Quot.sound]

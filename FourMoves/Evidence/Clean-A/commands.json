@@ -1,0 +1,255 @@
+{
+  "start": "2026-12-28T01:45:24.405589+00:00",
+  "host": "Windows",
+  "python": "3.11.9",
+  "lock_sha256": "922feeeb283a712f5ccd938f6d4147aecda0e5b77ec95e49f8efd50004f15cc5",
+  "order": [
+    "Game",
+    "Cells",
+    "Opening",
+    "Gaps",
+    "Edges",
+    "Rows",
+    "Pattern",
+    "Rigidity",
+    "Onsets",
+    "Boundary",
+    "Main"
+  ],
+  "status": "PASS",
+  "flags": [
+    "-j1",
+    "-t0",
+    "-DwarningAsError=true"
+  ],
+  "commands": [
+    {
+      "argv": [
+        "lean",
+        "--version"
+      ],
+      "exit": 0,
+      "seconds": 0.046,
+      "stdout_bytes": 76
+    },
+    {
+      "argv": [
+        "lean",
+        "--githash"
+      ],
+      "exit": 0,
+      "seconds": 0.047,
+      "stdout_bytes": 41
+    },
+    {
+      "argv": [
+        "lean",
+        "--print-prefix"
+      ],
+      "exit": 0,
+      "seconds": 0.047,
+      "stdout_bytes": 76
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Game.olean",
+        "Game.lean"
+      ],
+      "exit": 0,
+      "seconds": 0.782,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Cells.olean",
+        "Cells.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.218,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Opening.olean",
+        "Opening.lean"
+      ],
+      "exit": 0,
+      "seconds": 36.141,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Gaps.olean",
+        "Gaps.lean"
+      ],
+      "exit": 0,
+      "seconds": 14.765,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Edges.olean",
+        "Edges.lean"
+      ],
+      "exit": 0,
+      "seconds": 21.5,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Rows.olean",
+        "Rows.lean"
+      ],
+      "exit": 0,
+      "seconds": 9.828,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Pattern.olean",
+        "Pattern.lean"
+      ],
+      "exit": 0,
+      "seconds": 24.063,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Rigidity.olean",
+        "Rigidity.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.39,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Onsets.olean",
+        "Onsets.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.016,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Boundary.olean",
+        "Boundary.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.312,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "-o",
+        "Main.olean",
+        "Main.lean"
+      ],
+      "exit": 0,
+      "seconds": 1.0,
+      "stdout_bytes": 0
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "Audit.lean"
+      ],
+      "exit": 0,
+      "seconds": 3.266,
+      "stdout_bytes": 12514
+    },
+    {
+      "argv": [
+        "lean",
+        "-j1",
+        "-t0",
+        "-DwarningAsError=true",
+        "--run",
+        "Replay.lean"
+      ],
+      "exit": 0,
+      "seconds": 44.109,
+      "stdout_bytes": 50014
+    }
+  ],
+  "olean": {
+    "Game": "440fa5df42b9d232bfa55a5c336187a04959226925121a644d6fc4a56ab129a7",
+    "Cells": "2da45a1f9950f6281d93bfcb8119ae5058b4a2df8cd52a6b17f9d735d1e01239",
+    "Opening": "ef3e99349029d55c6e5128fe07d9eca0f49b73a056c1baf5ecffed58f3dc70ab",
+    "Gaps": "ce6b6a483df733c130493fdbf8763d7071dedc305213fd71df9fcd648013ddd0",
+    "Edges": "3d3e7ef3feede708bb45e2174b47f57f8f3587e3da3593520a00dba03360d814",
+    "Rows": "81a45adc5de0fd66f0e7c067ef3b2b1211366b604c181ac0e85adb8ede939985",
+    "Pattern": "3d5e9db290eaa4a63fb76866ed18825b680148fe8a6133f8518dc86e486d9a88",
+    "Rigidity": "1c36cb67d12d8b435254fa43d14a6ff8e43edfd6ddf1537eb35f587b2456cf53",
+    "Onsets": "523385839110852fe45b71ab6179eb669244a1c702dc5c5a32659ea1779d3ca0",
+    "Boundary": "9a4c37c2b42285a1e02cfa3c8bd1ab975a1a91a649f38fdaf624718ecae09c24",
+    "Main": "fe18c0531dd921fc080308a8cba17d75ff3a3c4604d266076593f0b921ed931b"
+  },
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "same_host_version": true,
+  "binary_sha256": "f59b0c515f65dbf96526279d77fb43152f76bdd77f5fb94f387b75139fafe68c",
+  "external_differences": [],
+  "named_declarations": 98,
+  "replayed": 1472,
+  "theorem_objects": 1435,
+  "compiler_only": 321,
+  "end": "2026-12-28T01:48:06.195879+00:00"
+}

@@ -1,0 +1,123 @@
+{
+  "grid": "2..32, k=2m..2m+16 plus (50,100), (64,129), (99,198)",
+  "cases": 530,
+  "boundary": 33,
+  "terms": 2351783,
+  "examples": [
+    {
+      "m": 2,
+      "k": 4,
+      "p_out": 17,
+      "p_sg": 34,
+      "mu_out": 12,
+      "mu_sg": 18,
+      "equal_SG_window_starts_and_width": [
+        18,
+        52,
+        14
+      ],
+      "terms": 66
+    },
+    {
+      "m": 2,
+      "k": 5,
+      "p_out": 21,
+      "p_sg": 42,
+      "mu_out": 15,
+      "mu_sg": 22,
+      "equal_SG_window_starts_and_width": [
+        22,
+        64,
+        17
+      ],
+      "terms": 81
+    },
+    {
+      "m": 3,
+      "k": 6,
+      "p_out": 26,
+      "p_sg": 78,
+      "mu_out": 18,
+      "mu_sg": 27,
+      "equal_SG_window_starts_and_width": [
+        27,
+        105,
+        21
+      ],
+      "terms": 126
+    },
+    {
+      "m": 4,
+      "k": 8,
+      "p_out": 35,
+      "p_sg": 140,
+      "mu_out": 24,
+      "mu_sg": 36,
+      "equal_SG_window_starts_and_width": [
+        36,
+        176,
+        28
+      ],
+      "terms": 204
+    },
+    {
+      "m": 6,
+      "k": 12,
+      "p_out": 53,
+      "p_sg": 318,
+      "mu_out": 36,
+      "mu_sg": 54,
+      "equal_SG_window_starts_and_width": [
+        54,
+        372,
+        42
+      ],
+      "terms": 414
+    },
+    {
+      "m": 99,
+      "k": 198,
+      "p_out": 890,
+      "p_sg": 88110,
+      "mu_out": 594,
+      "mu_sg": 891,
+      "equal_SG_window_starts_and_width": [
+        891,
+        89001,
+        693
+      ],
+      "terms": 89694
+    }
+  ],
+  "outside": [
+    {
+      "m": 3,
+      "k": 5,
+      "p_out": 22,
+      "p_sg": 66,
+      "mu_out": 15,
+      "mu_sg": 35,
+      "equal_SG_window_starts_and_width": [
+        35,
+        101,
+        18
+      ],
+      "terms": 119
+    },
+    {
+      "m": 4,
+      "k": 6,
+      "p_out": 27,
+      "p_sg": 108,
+      "mu_out": 18,
+      "mu_sg": 124,
+      "equal_SG_window_starts_and_width": [
+        124,
+        232,
+        22
+      ],
+      "terms": 254
+    }
+  ],
+  "status": "PASS"
+}

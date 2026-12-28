@@ -1,0 +1,94 @@
+[
+  {
+    "module": "Game",
+    "imports": [
+      "Std"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Cells",
+    "imports": [
+      "Game"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Opening",
+    "imports": [
+      "Cells"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Gaps",
+    "imports": [
+      "Opening"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Edges",
+    "imports": [
+      "Gaps"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Rows",
+    "imports": [
+      "Edges"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Pattern",
+    "imports": [
+      "Rows"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Rigidity",
+    "imports": [
+      "Pattern"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Onsets",
+    "imports": [
+      "Rigidity"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Boundary",
+    "imports": [
+      "Onsets"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Main",
+    "imports": [
+      "Boundary"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Audit",
+    "imports": [
+      "Main"
+    ],
+    "blocked_tokens": 0
+  },
+  {
+    "module": "Replay",
+    "imports": [
+      "Lean.Replay",
+      "Lean.Util.CollectAxioms"
+    ],
+    "blocked_tokens": 0
+  }
+]

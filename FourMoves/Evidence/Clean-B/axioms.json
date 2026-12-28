@@ -1,0 +1,340 @@
+{
+  "FourMoves.Rule": [],
+  "FourMoves.Positive": [],
+  "FourMoves.ExactlyFour": [],
+  "FourMoves.moves": [],
+  "FourMoves.P": [],
+  "FourMoves.Reach": [],
+  "FourMoves.Mex": [],
+  "FourMoves.IsSG": [],
+  "FourMoves.Loss": [],
+  "FourMoves.IsOutcome": [],
+  "FourMoves.Period": [],
+  "FourMoves.Exact": [],
+  "FourMoves.Spectrum": [],
+  "FourMoves.Spectrum.exact": [
+    "propext"
+  ],
+  "FourMoves.Period.multiple": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.Period.loss": [],
+  "FourMoves.IsSG.outcome": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.IsSG.unique": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.IsOutcome.unique": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.sorted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.size": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.pos": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.ppos": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.U": [],
+  "FourMoves.V": [],
+  "FourMoves.head": [],
+  "FourMoves.cell": [],
+  "FourMoves.word": [],
+  "FourMoves.back": [],
+  "FourMoves.Check": [],
+  "FourMoves.Local": [],
+  "FourMoves.u_range": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.u_first": [
+    "propext"
+  ],
+  "FourMoves.u_right": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.u_wrap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.u_repeat": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.at_cell": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.decompose": [
+    "propext"
+  ],
+  "FourMoves.back_spec": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.liftCheck": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.edgeA": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.firstBlock": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.check_zero": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.check_one": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band1": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band3": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band7": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band0": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band2": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band4start": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.edgeB": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band4rest": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band6": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.band8": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.laterBlocks": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.allCells": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.word_sg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.Zone": [],
+  "FourMoves.loss_cell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.lossLate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.noFourCell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.uniqueFour": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.mark": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.cellRepeat": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.repeatWord": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.repeatLoss": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.anchor": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.loss_dvd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.sg_dvd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.mismatchLoss": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.loss_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.sg_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.loss_spectrum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.sg_spectrum": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.transport": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.reduce_shift": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.sample": [],
+  "FourMoves.option5": [],
+  "FourMoves.test5": [],
+  "FourMoves.decTest5": [],
+  "FourMoves.finite5": [],
+  "FourMoves.cycle5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.checks5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.sampleSG": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.outcome5": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.sampleLoss": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.sampleGrundy": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.boundary": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.Solved": [],
+  "FourMoves.family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.identifies": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.ratio": [
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.everyMultiplier": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.unbounded": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.three": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "FourMoves.joint": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
