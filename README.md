@@ -1,3 +1,17 @@
+# Outcome and Grundy periods in subtraction games
+
+[中文](README.zh-CN.md)
+
+The least eventual period of the Sprague–Grundy sequence can exceed that of the win/loss sequence. The two studies below fix different quantities in a one-heap game.
+
+| Study | Result and scope |
+| --- | --- |
+| [Four move sizes](FourMoves/README.md) | For each integer m ≥ 2, four moves can be chosen under normal play so that the Grundy period is m times the outcome period. The report also gives the exact starting indices. |
+| [Wall and sink rules](#base-results) | Under either rule, 4 is the smallest outcome period permitting a longer Grundy period. The same construction realizes periods 4 and 4k under both rules for every positive integer k. |
+
+<details>
+<summary>Study notes, verification scope and version history</summary>
+
 ## [Every integer above one as a Grundy-to-outcome period ratio with four subtraction moves](FourMoves/README.md)
 
 四种步长减法博弈的整数周期比与精确起点
@@ -8,9 +22,9 @@ This software supplement contains Lean 4.19.0 sources, Chinese mathematical note
 
 [数学报告](FourMoves/数学证明.md) · [Verification](FourMoves/验收.md) · [Previous snapshot](https://github.com/QingCaiA/subtraction-periods/tree/b50bdff0590185d6b3178c471f200124d910fc2d)
 
----
+</details>
 
-# How much of a subtraction game does winning reveal?
+## Base results
 
 **Literature update · 24 December 2026.** In a later preprint, [Richard M. Low, Theorem 1.1](https://arxiv.org/abs/2612.36820v1), proves equality of the least eventual outcome and Grundy periods for ordinary normal play with at most three moves. Four moves can break equality. The threshold 4 here measures the least outcome period allowing separation. The simultaneous construction also treats the sink rule.
 
